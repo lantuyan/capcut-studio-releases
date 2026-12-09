@@ -10,9 +10,38 @@ Tải bản mới nhất tại **[Releases → Latest](https://github.com/lantuy
 
 ## Cài đặt
 
-**macOS**: mở file `.dmg`, kéo **CapCut Studio** vào **Applications**. Lần đầu mở: **chuột phải vào app → Open → Open** (app chưa ký với Apple nên macOS hỏi xác nhận một lần).
+**macOS**: mở file `.dmg`, kéo **CapCut Studio** vào **Applications**.
 
-**Windows**: chạy file `setup.exe`. Nếu hiện "Windows protected your PC" → bấm **More info → Run anyway**. Không cần quyền admin.
+### macOS báo "Apple could not verify “CapCut Studio” is free of malware…"
+
+App chưa ký với Apple (chưa có Apple Developer ID) nên macOS chặn lần mở đầu tiên. App không có hại. Mở bằng **một trong hai cách** dưới đây, chỉ cần làm **một lần**:
+
+**Cách 1: qua Cài đặt hệ thống (không cần Terminal)**
+
+1. Mở app như bình thường. Khi hiện cảnh báo, bấm **Done** (hoặc **OK**). Không bấm *Move to Trash*.
+2. Mở **System Settings (Cài đặt hệ thống) → Privacy & Security (Quyền riêng tư & Bảo mật)**.
+3. Kéo xuống phần **Security**, sẽ thấy dòng *"CapCut Studio" was blocked to protect your Mac*. Bấm **Open Anyway (Vẫn mở)**.
+4. Nhập mật khẩu máy (hoặc Touch ID), rồi bấm **Open Anyway** lần nữa.
+
+> macOS 14 Sonoma trở về trước có thể làm nhanh hơn: **chuột phải (Control + click) vào app → Open → Open**. Từ macOS 15 Sequoia cách này không còn tác dụng, hãy dùng Cách 1 hoặc Cách 2.
+
+**Cách 2: một lệnh Terminal (nhanh nhất, dùng được cho mọi bản macOS)**
+
+Mở **Terminal** (Spotlight → gõ `Terminal`), dán lệnh sau rồi Enter:
+
+```bash
+xattr -cr "/Applications/CapCut Studio.app"
+```
+
+Sau đó mở app bình thường. Nếu macOS báo *"CapCut Studio" is damaged and can't be opened*, cũng chạy đúng lệnh này.
+
+Các bản cập nhật về sau được app tự tải và tự gỡ chặn, không cần làm lại bước này.
+
+**Windows**: chạy file `setup.exe`. Không cần quyền admin.
+
+### Windows báo "Windows protected your PC" (SmartScreen)
+
+Bấm **More info (Thông tin thêm)** → **Run anyway (Vẫn chạy)**. Nếu trình duyệt (Edge/Chrome) chặn tải file, chọn **Keep (Giữ lại)** → **Keep anyway**.
 
 ## Lần đầu mở app
 
